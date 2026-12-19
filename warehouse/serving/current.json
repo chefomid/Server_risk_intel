@@ -1,3 +1,20 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d719348688b36773b449ba3a188740a3b8e590fe826044930f32a5ebf7ec3cad
-size 936
+{
+  "revision": "11:2026-12-19 09:12:10:data/ITA Data CY 2016.zip#ITA Data CY 2016.csv,data/ITA Data CY 2017.zip#ITA Data CY 2017.csv,data/ITA Data CY 2018.zip#ITA Data CY 2018.csv,data/ITA Data CY 2019.zip#ITA Data CY 2019.csv,data/ITA-Data-CY-2020.zip#ITA Data CY 2020.csv,data/ITA-data-cy2021.zip#ITA 2021 data.csv,data/ITA-data-cy2022.zip#CY 2022.csv,data/ITA_300A_Summary_Data_2025_through_08-31-2026.csv,data/ITA_Case_Detail_Data_2023_through_12-31-2023OIICS.zip#ITA Case Detail Data 2023 through 12-31-2023OIICS.csv,data/ITA_Case_Detail_Data_2024_through_12-31-2025.zip#ITA_Case_Detail_Data_2024_through_12-31-2025.csv,data/ITA_Case_Detail_Data_2025_through_08-31-2026.csv",
+  "built_at": "2026-12-19 09:13:52",
+  "summary_300a": {
+    "file": "summary_300a-20261219T091236036619Z.parquet",
+    "rows": 2411159
+  },
+  "case_detail": {
+    "file": "case_detail-20261219T091251659760Z.parquet",
+    "rows": 2362855
+  },
+  "employer_accounts": {
+    "file": "employer_accounts-20261219T091346944863Z.parquet",
+    "rows": 341363
+  },
+  "employer_names": {
+    "file": "employer_names-20261219T091346944863Z.parquet",
+    "rows": 448468
+  }
+}

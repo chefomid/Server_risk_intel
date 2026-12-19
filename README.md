@@ -49,16 +49,18 @@ git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
 git push -u origin main
 ```
 
-**What is not pushed** (see `.gitignore`): `warehouse/parquet/` (per-file staging), `warehouse/catalog.sqlite`, API key file, `.venv`, `.env`.
+**What is not pushed** (see `.gitignore`): `warehouse/api_key` only (set `RISK_INTEL_API_KEY` on the host). `.venv` and `.env` stay local.
 
-**Data and serving tables** live under `data/` and `warehouse/serving/` and are stored with **Git LFS** (several files are over GitHub's 100 MB limit). After clone:
+The **database** in `warehouse/` (`catalog.sqlite`, `parquet/`, `serving/` including EIN employer tables) and raw files in `data/` are on **Git LFS**. Cloud deploy after clone:
 
-```powershell
-git lfs install
-git clone https://github.com/YOUR_USER/YOUR_REPO.git
-cd YOUR_REPO
-git lfs pull
+```bash
+git lfs install && git lfs pull
+export RISK_INTEL_API_KEY='your-secret'
+pip install .
+python -m risk_intel serve
 ```
+
+Serving is pre-built; you do not need to run ingest unless you change `data/`.
 
 ## Deployment: Vercel vs container hosts
 

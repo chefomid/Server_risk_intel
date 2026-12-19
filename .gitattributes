@@ -1,3 +1,4 @@
-# OSHA source files and built serving tables exceed GitHub's 100 MB limit.
+# Large OSHA sources and DuckDB warehouse files (GitHub 100 MB file limit).
 data/** filter=lfs diff=lfs merge=lfs -text
-warehouse/serving/** filter=lfs diff=lfs merge=lfs -text
+warehouse/**/*.parquet filter=lfs diff=lfs merge=lfs -text
+warehouse/catalog.sqlite filter=lfs diff=lfs merge=lfs -text
