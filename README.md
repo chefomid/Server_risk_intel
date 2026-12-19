@@ -49,9 +49,16 @@ git remote add origin https://github.com/YOUR_USER/YOUR_REPO.git
 git push -u origin main
 ```
 
-**What is not pushed** (see `.gitignore`): `warehouse/`, large `data/*.csv` and `data/**/*.zip`, `.venv`, secrets in `.env`.
+**What is not pushed** (see `.gitignore`): `warehouse/parquet/` (per-file staging), `warehouse/catalog.sqlite`, API key file, `.venv`, `.env`.
 
-Your OSHA source files and built warehouse stay on your machine unless you choose to store them elsewhere (release assets, object storage, etc.).
+**Data and serving tables** live under `data/` and `warehouse/serving/` and are stored with **Git LFS** (several files are over GitHub's 100 MB limit). After clone:
+
+```powershell
+git lfs install
+git clone https://github.com/YOUR_USER/YOUR_REPO.git
+cd YOUR_REPO
+git lfs pull
+```
 
 ## Deployment: Vercel vs container hosts
 

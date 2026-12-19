@@ -5,9 +5,12 @@ __pycache__/
 .pytest_cache/
 .env
 .vercel
-warehouse/
-data/*.csv
-data/*.zip
-data/**/*.csv
-data/**/*.zip
 Untitled
+# Warehouse scratch and secrets (serving/ is committed via Git LFS)
+warehouse/api_key
+warehouse/ingest.lock
+warehouse/ingest.log
+warehouse/tmp/
+warehouse/catalog.sqlite
+warehouse/parquet/
+warehouse/ingest_status.json
