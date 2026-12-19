@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+.vercel
+warehouse/
+data/*.csv
+data/*.zip
+data/**/*.csv
+data/**/*.zip
+Untitled

@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+warehouse
+data/**/*.csv
+data/**/*.zip
+data/**/*.CSV
+data/**/*.ZIP
+.git
+agent-transcripts
+Untitled

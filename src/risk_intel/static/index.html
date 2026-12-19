@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Risk Intel</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="rail">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">RI</span>
+        <div>
+          <p class="brand-name">Risk Intel</p>
+          <p class="brand-sub">OSHA filings on this laptop</p>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Sections">
+        <button type="button" data-tab="overview" class="active">Overview</button>
+        <button type="button" data-tab="summaries">Establishments</button>
+        <button type="button" data-tab="cases">Cases</button>
+        <button type="button" data-tab="files">Data files</button>
+        <button type="button" data-tab="api">API</button>
+      </nav>
+      <p class="rail-foot">Served from this computer. Injury narratives can be graphic.</p>
+    </aside>
+    <div class="main">
+      <header class="top">
+        <div>
+          <p class="kicker" id="kicker">Overview</p>
+          <h1 id="title">Workplace injury filings</h1>
+        </div>
+        <div class="top-meta">
+          <span id="ready-pill" class="pill">Checking</span>
+          <span id="elapsed" class="muted"></span>
+        </div>
+      </header>
+      <div id="banner" class="banner" hidden></div>
+      <div id="filters" class="filters"></div>
+      <div id="view" class="view"></div>
+    </div>
+  </div>
+  <div id="backdrop" class="backdrop" hidden></div>
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-label="Record detail">
+    <div class="drawer-bar">
+      <h2 id="drawer-title">Record</h2>
+      <button type="button" id="drawer-close">Close</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+  <script src="/static/app.js"></script>
+</body>
+</html>

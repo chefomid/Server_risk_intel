@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "pip install --upgrade pip && pip install -r requirements.txt && pip install .",
+  "buildCommand": "python -m compileall -q src",
+  "framework": null,
+  "regions": ["iad1"]
+}

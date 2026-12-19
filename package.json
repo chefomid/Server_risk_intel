@@ -1,0 +1,9 @@
+{
+  "name": "risk-intel",
+  "private": true,
+  "description": "Local OSHA injury and illness server. The browser app and the API are the same process.",
+  "scripts": {
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File ./run.ps1 serve",
+    "dev:all": "powershell -NoProfile -ExecutionPolicy Bypass -File ./run.ps1 serve"
+  }
+}
